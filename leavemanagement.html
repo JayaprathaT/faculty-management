@@ -1,0 +1,48 @@
+<html lang="en">
+<head>
+    <title>Faculty leave management</title>
+</head>
+<body style="background-color: rgb(220, 238, 238);">
+        <center>
+            <h3 style="text-align: center;">APPLY FOR YOUR LEAVE:</h3>
+            <label for="name" >FACULTY NAME</label>
+        <input type="text" id="name"required><br></br>
+        <label for="name" >DEPARTMENT</label>
+        <input type="text" id="dept"required><br></br>
+        <label for="leave">LEAVE DAYS</label>
+        <input type="number" id="leave"required><br></br>
+        <label for="reason">LEAVE REASON</label>
+        <input type="text" id="reason"required><br></br>
+        <label>PHONE:</label>
+         <input type="text" id="phone"required><br></br>
+        <button style="background-color: rgb(121, 121, 224);" onclick="leaveform()">LEAVE FORM</button></center>
+        <br>
+        <h3 style="text-align: center;">YOUR LEAVE FORM</h3>
+        <center>
+            <br>
+            <div style="background-color: antiquewhite;height: 250px;width:250px">
+                <br><br>
+        <p><Strong>Name:</Strong><span id="p-name"></span></p>
+        <p><Strong>Department:</Strong><span id="p-dept"></span></p>
+        <p><Strong>LEAVE DAYS:</Strong><span id="p-leave"></span></p>
+        <p><Strong>REASON:</Strong><span id="p-reason"></span></p>
+        <p><Strong>PHONE NO:</Strong><span id="p-phone"></span></p></center>
+       <center> <button style="background-color: rgb(145, 145, 221);"onclick="final()">Submit</button></center>
+       </div>
+<script>
+    function leaveform()
+    {
+        document.getElementById("p-name").textContent=document.getElementById("name").value;
+        document.getElementById("p-dept").textContent=document.getElementById("dept").value;
+        document.getElementById("p-leave").textContent=document.getElementById("leave").value;
+        document.getElementById("p-reason").textContent=document.getElementById("reason").value;
+        document.getElementById("p-phone").textContent=document.getElementById("phone").value;
+    }
+    function final()
+    {
+        alert("Your Leave Form Has submitted Successfully");
+    }
+</script>
+    </form>
+</body>
+</html>
